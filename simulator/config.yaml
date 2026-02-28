@@ -1,0 +1,15 @@
+api_base: http://localhost:8000/api/v1
+ws_url: ws://localhost:8000/api/v1/ws/simulator
+interval_seconds: 2
+
+devices:
+  - id: sensor-01
+    type: temperature_humidity
+    params:
+      temp_base: 22.0
+      humidity_base: 55.0
+  - id: sensor-02
+    type: temperature_humidity
+    params:
+      temp_base: 25.0
+      humidity_base: 60.0
