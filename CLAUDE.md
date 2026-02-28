@@ -68,7 +68,31 @@ cd simulator && python -m simulator.main
 
 # Add shadcn component
 cd frontend && npx shadcn@latest add button
+
+# Database migrations (Alembic)
+cd backend && alembic upgrade head
+cd backend && alembic revision --autogenerate -m "description"
+cd backend && alembic downgrade -1
+cd backend && alembic history
 ```
+
+## AI 图片生成（Nano Banana Pro）
+
+项目支持通过 Gemini 3 Pro 生成 UI 素材和图标。
+
+### 生成图片
+```bash
+uv run /home/ubuntu/.npm-global/lib/node_modules/openclaw/skills/nano-banana-pro/scripts/generate_image.py \
+  --prompt "描述" --filename "output.png" --resolution 1K
+```
+
+### 编辑图片
+```bash
+uv run /home/ubuntu/.npm-global/lib/node_modules/openclaw/skills/nano-banana-pro/scripts/generate_image.py \
+  --prompt "编辑说明" --filename "output.png" -i "input.png" --resolution 2K
+```
+
+需要设置 `GEMINI_API_KEY` 环境变量。
 
 ## Key Rules
 - Mobile-first: design phone view first

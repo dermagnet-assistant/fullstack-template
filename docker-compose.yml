@@ -25,7 +25,7 @@ services:
   simulator:
     build:
       context: ./simulator
-      dockerfile: ../backend/Dockerfile
+      dockerfile: Dockerfile
     volumes:
       - ./simulator:/app
     command: python -m simulator.main

@@ -47,6 +47,20 @@ bash scripts/dev.sh
 
 See [CLAUDE.md](./CLAUDE.md) for coding standards and conventions.
 
+## AI Image Generation
+
+This template supports generating UI assets via [Nano Banana Pro](https://github.com/openclaw/nano-banana-pro) (Gemini 3 Pro):
+
+```bash
+# Set your API key
+export GEMINI_API_KEY=your-key
+
+# Generate project assets
+bash scripts/generate-assets.sh
+```
+
+See `CLAUDE.md` for more details on image generation commands.
+
 ## License
 
 MIT
